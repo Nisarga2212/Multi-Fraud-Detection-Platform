@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from html.kodesolution.com/2025/digitaal-html/index-4.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 26 Aug 2025 07:37:27 GMT -->
+
+<head>
+    <meta charset="utf-8">
+    <title>Multi Fraud Detection System</title>
+    <!-- Stylesheets -->
+    <link href="static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="static/css/style.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="static/images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="static/images/favicon.png" type="image/x-icon">
+
+    <!-- Responsive -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .logo {
+            display: flex;
+            justify-content: flex-end;
+            /* Moves logo to the right */
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <!-- Preloader -->
+
+        <!-- Main Header-->
+        <header class="main-header header-style-one style-two">
+            <div class="outer-box">
+                <div class="header-lower">
+                    <div class="inner-container">
+                        <!-- Main box -->
+                        <div class="main-box">
+                            <div class="logo-box">
+                                <div class="logo"><a href="/"><img src="static/images/logo.png" alt="Logo"
+                                            style="height:100px;width:200px;margin-right:90px"></a></div>
+                            </div>
+
+                            <!--Nav Box-->
+                            <div class="nav-outer">
+                                <nav class="nav main-menu">
+                                    <ul class="navigation">
+                                        <li class="current dropdown"><a href="/">Home</a>
+                                        </li>
+
+
+                                        <li><a href="/about">About</a></li>
+                                        <li><a href="/methodology">Methodology</a></li>
+                                        <li><a href="/predict">Review</a></li>
+                                        <li><a href="/fraud">Fraud</a></li>
+
+                                        {% if current_user.is_authenticated %}
+                                        <li><a href="{{ url_for('logout') }}">Logout</a></li>
+                                        {% else %}
+                                        <li><a href="{{ url_for('login') }}">Login</a></li>
+                                        {% endif %}
+
+                                    </ul>
+                                </nav>
+
+                                <!-- Outer Box -->
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu  -->
+            <div class="mobile-menu">
+                <div class="menu-backdrop"></div>
+                <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+                <nav class="menu-box">
+                    <div class="upper-box">
+                        <div class="nav-logo"><a href="/"><img src="static/images/logo.png" alt="Logo"
+                                    style="height:100px;width:200px"></a></div>
+                        <div class="close-btn"><i class="icon fa fa-times"></i></div>
+                    </div>
+                    <ul class="navigation clearfix">
+                        <!--Keep This Empty / Menu will come through Javascript-->
+                    </ul>
+                    <ul class="contact-list-one">
+                        <li>
+                            <i class="icon lnr-icon-envelope1"></i>
+                            <span class="title">Send Email</span>
+                            <div class="text"><a
+                                    href="https://html.kodesolution.com/cdn-cgi/l/email-protection#016d6076726e6f416479606c716d642f626e6c"><span
+                                        class="__cf_email__"
+                                        data-cfemail="63020f0e024d0f0214100c0d23061b020e130f064d000c0e">[email&#160;protected]</span></a>
+                            </div>
+                        </li>
+                    </ul>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="icon fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="icon fab fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="icon fab fa-pinterest-p"></i></a></li>
+                        <li><a href="#"><i class="icon fab fa-vimeo-v"></i></a></li>
+                    </ul>
+                </nav>
+            </div><!-- End Mobile Menu -->
+
+
+
+            <!-- Sticky Header  -->
+            <div class="sticky-header">
+                <div class="auto-container">
+                    <div class="inner-container">
+                        <!--Logo-->
+                        <div class="logo-en">
+                            <a href="/">
+                                <img src="static/images/logo.png" alt="Logo" style="height:100px">
+                            </a>
+                        </div>
+
+                        <!--Right Col-->
+                        <div class="nav-outer">
+                            <!-- Main Menu -->
+                            <nav class="main-menu">
+                                <div class="navbar-collapse show collapse clearfix">
+                                    <ul class="navigation clearfix">
+                                        <!--Keep This Empty / Menu will come through Javascript-->
+                                    </ul>
+                                </div>
+                            </nav><!-- Main Menu End-->
+
+                            <!--Mobile Navigation Toggler-->
+                            <div class="mobile-nav-toggler"><span class="icon lnr-icon-bars"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Sticky Menu -->
+        </header>
+        <!--End Main Header -->
+
+        {% block body %}
+        {% endblock body %}
+
+
+        <!-- Main Footer -->
+        <footer class="main-footer footer-style-four">
+            <!-- Widgets Section -->
+            <div class="widgets-section">
+                <div class="anim-icons">
+                    <div class="image-1 tm-gsap-img-parallax"><img src="static/images/icons/shape-style55.png" alt="">
+                    </div>
+                    <div class="image-2"><img src="static/images/icons/shape-style57.png" alt=""></div>
+                </div>
+                <!-- Footer Top -->
+                <div class="footer-top">
+
+                </div>
+                <!-- End Footer Top -->
+                <div class="container">
+                    <div class="row">
+                        <!-- Footer Column -->
+                        <div class="footer-column col-lg-4 col-md-6">
+                            <div class="footer-widget about-widget wow fadeInLeft">
+                                <div class="logo-en">
+                                    <a href="/">
+                                        <img src="static/images/logo.png" alt="Logo" style="height:100px">
+                                    </a>
+                                </div>
+                                <div class="widget-content">
+                                    <div class="text">
+                                        Detect and prevent multiple types of fraud using advanced AI and machine
+                                        learning.
+                                        Our system identifies suspicious patterns, verifies data authenticity, and
+                                        ensures
+                                        secure, trustworthy digital interactions across platforms.
+                                    </div>
+
+                                    <div class="social-widget">
+                                        <ul class="social-icon-list">
+                                            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                            <li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+                                            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- footer column -->
+                        <div class="footer-column col-lg-2 col-md-6">
+                            <div class="footer-widget links-widget wow fadeInLeft" data-wow-delay="200ms">
+                                <h5 class="widget-title">Quick Link</h5>
+                                <div class="widget-content">
+                                    <ul class="user-links">
+                                        <li><a href="/">Home</a></li>
+                                        <li><a href="/about">About Us</a></li>
+                                        <li><a href="/methodology">Methodology</a></li>
+                                        <li><a href="/predict">Detect Review</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- footer column -->
+                        <div class="footer-column col-lg-3 col-md-6">
+                            <div class="footer-widget links-widget wow fadeInLeft" data-wow-delay="300ms">
+                                <h5 class="widget-title">Explore Links</h5>
+                                <div class="widget-content">
+                                    <ul class="user-links">
+                                        <li><a href="/register">Register</a></li>
+                                        <li><a href="/login">Login</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- footer column -->
+
+                    </div>
+                </div>
+            </div>
+            <!-- End Widgets Section -->
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="inner-container">
+                        <div class="copyright-text">© Copyright 2025 Reserved by fake review.com</div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- End Footer Bottom -->
+        </footer>
+        <!--End Main Footer -->
+
+    </div><!-- End Page Wrapper -->
+
+    <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="static/js/jquery.js"></script>
+    <script src="static/js/popper.min.js"></script>
+    <script src="static/js/bootstrap.min.js"></script>
+    <script src="static/js/jquery.fancybox.js"></script>
+    <script src="static/js/jquery-ui.js"></script>
+    <script src="static/js/gsap.min.js"></script>
+    <script src="static/js/ScrollTrigger.min.js"></script>
+    <script src="static/js/splitType.js"></script>
+    <script src="static/js/wow.js"></script>
+    <script src="static/js/aos.js"></script>
+    <script src="static/js/select2.min.js"></script>
+    <script src="static/js/appear.js"></script>
+    <script src="static/js/knob.js"></script>
+    <script src="static/js/swiper.min.js"></script>
+    <script src="static/js/custom-gsap.js"></script>
+    <script src="static/js/script.js"></script>
+</body>
+
+<!-- Mirrored from html.kodesolution.com/2025/digitaal-html/index-4.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 26 Aug 2025 07:38:17 GMT -->
+
+</html>

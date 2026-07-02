@@ -1,0 +1,112 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Conda
+.conda/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Flask
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# NLTK downloads
+nltk_data/
+
+# Temporary
+temp.txt
+
+
+
+
+instance/
+
+
+
+# Python bytecode
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# TensorBoard logs
+logs/
+
+# IDE settings
+.idea/
+
+
+
+# Large videos
+static/images/*.mp4
+
+
+
+# ML models
+models/
+*.h5
+*.pkl
+*.onnx
+
+# datasets
+csv/*.csv
+
+# nltk
+nltk_data/
+
+# videos
+*.mp4
+
+# cache
+__pycache__/
+*.pyc
+
+# virtual env
+venv/
+env/

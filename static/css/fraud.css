@@ -1,0 +1,171 @@
+
+
+/* -------------------- Flash Messages -------------------- */
+.flash-messages-container {
+  margin-bottom: 20px;
+}
+
+.flash-message {
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.flash-message.success {
+  background-color: rgba(40, 167, 69, 0.2);
+  border: 1px solid #28a745;
+  color: #9affb4;
+}
+
+.flash-message.error {
+  background-color: rgba(220, 53, 69, 0.2);
+  border: 1px solid #dc3545;
+  color: #ffb6b6;
+}
+
+/* -------------------- Form Elements -------------------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 500;
+  color: #e0e0e0;
+  margin-bottom: 5px;
+}
+
+input, select {
+  background: rgba(222, 217, 217, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  padding: 10px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Darker select box for better readability on dark mode */
+select {
+  background-color: rgba(25, 25, 25, 0.9);
+  color: #fff;
+  appearance: none;              /* removes default arrow styling */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+
+/* Optional: Add a custom dropdown arrow using a gradient */
+select {
+  background-image: linear-gradient(45deg, transparent 50%, #d38038 50%),
+                    linear-gradient(135deg, #d38038 50%, transparent 50%);
+  background-position: calc(100% - 20px) calc(1em + 2px),
+                       calc(100% - 15px) calc(1em + 2px);
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 30px; /* space for the arrow */
+}
+
+/* Focus effect */
+input:focus, select:focus {
+  border-color: rgba(211, 128, 56, 1);
+  outline: none;
+  background: rgba(40, 40, 40, 0.95);
+}
+
+
+/* -------------------- Submit Button -------------------- */
+button[type="submit"] {
+  background-color: rgba(211, 128, 56, 1);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: rgba(185, 105, 40, 1);
+  transform: translateY(-2px);
+}
+
+/* -------------------- Prediction Result Section -------------------- */
+.prediction-result-section {
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.prediction-result-section.safe {
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid rgba(40, 167, 69, 0.5);
+}
+
+.prediction-result-section.fraud {
+  background: rgba(220, 53, 69, 0.15);
+  border: 1px solid rgba(220, 53, 69, 0.5);
+}
+
+.status-safe {
+  color: #4ee173;
+  font-weight: bold;
+}
+
+.status-fraud {
+  color: #ff6961;
+  font-weight: bold;
+}
+
+/* -------------------- Fraud Info Section -------------------- */
+.fraud-info-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 20px;
+  text-align: left;
+}
+
+.fraud-info-box h3 {
+  color: #ff7979;
+  margin-bottom: 10px;
+}
+
+.fraud-info-box h4 {
+  color: #f1c27d;
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.fraud-info-box ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.fraud-info-box li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+/* -------------------- Images -------------------- */
+.prediction-result-section img {
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 768px) {
+  .container {
+    padding: 25px 20px;
+  }
+}
+

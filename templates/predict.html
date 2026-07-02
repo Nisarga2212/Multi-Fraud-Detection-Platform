@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block body %}
+
+<!-- Start main-content -->
+<section class="page-title" style="background-image: url(static/images/background/page-title.jpg);">
+  <div class="auto-container">
+    <div class="title-outer text-center">
+      <h1 class="title">Predict</h1>
+      <ul class="page-breadcrumb">
+        <li><a href="/">Home</a></li>
+        <li>Predict</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- end main-content -->
+
+<!-- Prediction Section Start -->
+<!-- Prediction Section Start -->
+<section class="contact-details">
+  <div class="container">
+    <div class="row">
+
+      <!-- Info Section: Moved above -->
+      <div class="col-12 mb-4">
+        <div class="contact-details__right text-center">
+          <div class="sec-title">
+            <h2>AI-Powered Fake Review Detection</h2>
+            <div class="text">
+              Our system ensures authentic customer feedback using AI & Machine Learning. 
+              Real-time detection helps businesses eliminate fake and spammy reviews.  
+            
+              By analyzing writing patterns, sentiment, and linguistic features, the model can identify suspicious behavior that humans often miss.  
+            
+              This not only protects customers from misleading content but also strengthens brand credibility, boosts user trust, and enhances overall decision-making for both buyers and businesses.  
+         
+              The system continuously learns from new data, adapting to evolving review manipulation techniques.  
+              It also supports multilingual analysis, ensuring global coverage for diverse businesses.  
+        
+              With detailed reporting and actionable insights, organizations can easily filter genuine reviews, improve transparency, and build long-term customer loyalty.  
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left Side: Prediction Form -->
+      <div class="col-12">
+      
+
+        <!-- Prediction Form -->
+        <form action="/predict" method="post" class="mb-4">
+          <!-- Text input -->
+          <div class="mb-3">
+            <label for="review" class="form-label text-light fw-bold">Enter your review for detection:</label>
+            <textarea name="review" id="review" class="form-control text-white bg-dark"
+              rows="6" placeholder="Type your review here..." required>{{ review }}</textarea>
+          </div>
+
+          <div class="mb-5">
+            <button type="submit" class="theme-btn btn-style-one mb-3 mb-xl-0">
+              <span class="btn-title">Submit</span>
+            </button>
+          </div>
+        </form>
+
+        {% if result %}
+        <div class="alert alert-dark border-0 shadow-lg mt-3" style="background-color: #1e1e1e; color: white;">
+          <strong class="d-block mb-2 text-white">Result:</strong>
+          <div style="font-size: 18px;">{{ result|safe }}</div>
+        </div>
+        {% endif %}
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Prediction Section End -->
+
+<!-- Prediction Section End -->
+
+{% endblock body %}

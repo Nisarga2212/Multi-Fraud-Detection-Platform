@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block body %}
+
+<!-- Start main-content -->
+<section class="page-title" style="background-image: url(static/images/background/page-title.jpg);">
+  <div class="auto-container">
+    <div class="title-outer text-center">
+      <h1 class="title">Detect Image</h1>
+      <ul class="page-breadcrumb">
+        <li><a href="/">Home</a></li>
+        <li>Detect Image</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- end main-content -->
+
+<!-- Prediction Section Start -->
+<section class="contact-details">
+  <div class="container">
+    <div class="row">
+
+      <!-- Left Side: Prediction Form -->
+      <div class="col-xl-7 col-lg-6">
+        <div class="sec-title">
+          <span class="sub-title">Fake Review Detection</span>
+        </div>
+
+        <!-- Prediction Form -->
+        <form action="/detect-image" method="post" enctype="multipart/form-data" class="mb-4">
+  <div class="mb-3">
+    <label for="review_image" class="form-label text-light fw-bold">Upload an image containing the review:</label>
+    <input type="file" name="review_image" id="review_image"
+      class="form-control text-white bg-dark" accept="image/*" required>
+    <small class="text-secondary">Accepted formats: JPG, PNG, JPEG</small>
+  </div>
+
+  <div class="mb-5">
+    <button type="submit" class="theme-btn btn-style-one mb-3 mb-xl-0">
+      <span class="btn-title">Upload</span>
+    </button>
+  </div>
+</form>
+
+
+        {% if result %}
+        <div class="alert alert-dark border-0 shadow-lg mt-3" style="background-color: #1e1e1e; color: white;">
+          <strong class="d-block mb-2 text-white">Result:</strong>
+          <div style="font-size: 18px;">{{ result|safe }}</div>
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Right Side: Info Section -->
+      <div class="col-xl-5 col-lg-6">
+        <div class="contact-details__right">
+          <div class="sec-title">
+            <span class="sub-title">Need any help?</span>
+            <h2>AI-Powered Fake Review Detection</h2>
+            <div class="text">
+              Our system ensures authentic customer feedback using AI & Machine Learning. 
+              Real-time detection helps businesses eliminate fake and spammy reviews.  
+              <br><br>
+              By analyzing writing patterns, sentiment, and linguistic features, the model can identify suspicious behavior that humans often miss.  
+              <br><br>
+              This not only protects customers from misleading content but also strengthens brand credibility, boosts user trust, and enhances overall decision-making for both buyers and businesses.  
+              <br><br>
+              The system continuously learns from new data, adapting to evolving review manipulation techniques.  
+              It also supports multilingual analysis, ensuring global coverage for diverse businesses.  
+              <br><br>
+              With detailed reporting and actionable insights, organizations can easily filter genuine reviews, improve transparency, and build long-term customer loyalty.  
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Prediction Section End -->
+
+{% endblock body %}

@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+{% block body %}
+
+
+	<!-- Start main-content -->
+	<section class="page-title" style="background-image: url(static/images/background/page-title.jpg);">
+		<div class="auto-container">
+			<div class="title-outer text-center">
+				<h1 class="title">Methodology</h1>
+				<ul class="page-breadcrumb">
+					<li><a href="/">Home</a></li>
+					<li>Methodology</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<!-- end main-content -->
+
+  <!-- Services Section -->
+<section class="services-section-seven pb-90">
+  <div class="inner-section">
+    <div class="anim-icons">
+      <img class="static/images-shape1" src="static/images/icons/shape-style45.png" alt="">
+    </div>
+    <div class="container">
+      <div class="sec-title">
+        <div class="row">
+          <div class="col-lg-7">
+            <span class="sub-title wow fadeInUp">
+              <img class="icon-img" src="static/images/icons/sub-title-shape.png" alt=""> Methodology
+            </span>
+            <h2 class="title mb-lg-0 wow fadeInUp">How Our <br> Multi-Fraud Detection System <span>Works</span></h2>
+          </div>
+          <div class="col-lg-5">
+            <div class="text">
+              Our system integrates advanced data analytics, anomaly detection, and natural language processing models
+              to detect multiple types of fraud — including fake reviews, phishing websites, and fraudulent transactions.
+            </div>
+            <a href="/predict" class="theme-btn btn-style-four">
+              <span class="btn-title">Try Detection Demo</span>
+              <span class="dot-box"><span class="dot-item"></span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="outer-box">
+
+        <!-- E-commerce & Merchant Fraud Detection -->
+        <div class="service-block-seven">
+          <div class="inner-box active">
+            <div class="title-box">
+              <div class="number">{<span>01</span>}</div>
+              <div class="title">Transaction Fraud Detection</div>
+            </div>
+            <div class="content-box">
+              <div class="image-column">
+                <div class="inner-column">
+                  <figure class="image">
+                    <img src="static/images/resource/ecommerce.jpg" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="content-column">
+                <div class="inner-column">
+                  <div class="info-list">
+                    <div class="list-item"><span>Data Collection:</span> Gathers transaction logs, merchant records, and payment histories.</div>
+                    <div class="list-item"><span>Feature Engineering:</span> Extracts behavioral and transactional features for anomaly detection.</div>
+                    <div class="list-item"><span>Model Training:</span> Machine learning models detect unusual activity, fake merchants, or duplicate transactions.</div>
+                    <div class="list-item"><span>Output:</span> Flags suspicious transactions and assigns risk scores in real time.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fake Review Detection -->
+        <div class="service-block-seven">
+          <div class="inner-box">
+            <div class="title-box">
+              <div class="number">{<span>02</span>}</div>
+              <div class="title">Fake Review Detection</div>
+            </div>
+            <div class="content-box">
+              <div class="image-column">
+                <div class="inner-column">
+                  <figure class="image">
+                    <img src="static/images/resource/review.jpg" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="content-column">
+                <div class="inner-column">
+                  <div class="info-list">
+                    <div class="list-item"><span>Data Collection:</span> Collects product reviews and user-generated content from e-commerce and social platforms.</div>
+                    <div class="list-item"><span>Text Processing:</span> Uses NLP for tokenization, stopword removal, and sentiment extraction.</div>
+                    <div class="list-item"><span>Model Training:</span> Trains classifiers to detect spam, biased, or bot-generated reviews.</div>
+                    <div class="list-item"><span>Visualization:</span> Displays real vs. fake review ratios, trends, and word clouds for insights.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phishing & Fake Website Detection -->
+        <div class="service-block-seven">
+          <div class="inner-box">
+            <div class="title-box">
+              <div class="number">{<span>03</span>}</div>
+              <div class="title">Phishing Website Detection</div>
+            </div>
+            <div class="content-box">
+              <div class="image-column">
+                <div class="inner-column">
+                  <figure class="image">
+                    <img src="static/images/resource/phishing.jpg" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="content-column">
+                <div class="inner-column">
+                  <div class="info-list">
+                    <div class="list-item"><span>Data Collection:</span> Gathers datasets of phishing and legitimate URLs for training.</div>
+                    <div class="list-item"><span>Feature Extraction:</span> Analyzes URL structures, SSL certificates, and page content metadata.</div>
+                    <div class="list-item"><span>Model Training:</span> Uses supervised learning classifiers to distinguish safe vs. malicious websites.</div>
+                    <div class="list-item"><span>Real-Time Detection:</span> Alerts users when suspicious URLs or websites are detected.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Model Evaluation & Insights -->
+        <div class="service-block-seven">
+          <div class="inner-box">
+            <div class="title-box">
+              <div class="number">{<span>04</span>}</div>
+              <div class="title">Model Evaluation & Insights</div>
+            </div>
+            <div class="content-box">
+              <div class="image-column">
+                <div class="inner-column">
+                  <figure class="image">
+                    <img src="static/images/resource/accuracy.jpg" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="content-column">
+                <div class="inner-column">
+                  <div class="info-list">
+                    <div class="list-item"><span>Training Accuracy:</span> 95% average across all models.</div>
+                    <div class="list-item"><span>Validation Accuracy:</span> 92–94% depending on the dataset.</div>
+                    <div class="list-item"><span>Evaluation Metrics:</span> Precision, Recall, F1-score, and ROC-AUC for balanced evaluation.</div>
+                    <div class="list-item"><span>Outcome:</span> Ensures high accuracy, minimal false positives, and actionable fraud detection insights.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!--End Services Section -->
+{% endblock body %}
+
